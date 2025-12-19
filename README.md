@@ -11,7 +11,7 @@ Gradle commands:
 
 then
 
-```java -jar build-tools-exercises-1.0-SNAPSHOT.jar``
+```java -jar build-tools-exercises-1.0-SNAPSHOT.jar```
 
 and finally to run version with two params:
 
